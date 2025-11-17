@@ -3,6 +3,10 @@ import './Header.css'
 import { Link } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import { signOutAsync } from '../../services/action/autentication';
+import img from '/src/img/search-interface-symbol.png';
+import img1 from '/src/img/location.png';
+import img2 from '/src/img/user.png';
+import img3 from '/src/img/heart.png';
 
 const Header = () => {
 
@@ -27,7 +31,7 @@ const Header = () => {
                     <div className="col-4">
                         <div className="search-button d-flex justify-content-center align-items-center mt-2 position-relative">
                             <input type="text" className="search-input" placeholder="Search" />
-                            <img src="./src/img/search-interface-symbol.png" alt="" className="search-icon" />
+                            <img src={img} alt="" className="search-icon" />
                         </div>
 
                     </div>
@@ -35,9 +39,9 @@ const Header = () => {
                     <div className="col-4 d-flex justify-content-end align-items-center">
 
                         <div className="cart-button d-flex align-items-center mx-3 mt-2 ">
-                            <img src="./src/img/location.png" className='mx-2' alt="" height={20} />
-                            <img src="./src/img/user.png" alt="" className='mx-2' height={20} />
-                            <img src="./src/img/heart.png" alt="" className='mx-2' height={20} />
+                            <img src={img1} className='mx-2' alt="" height={20} />
+                            <img src={img2} alt="" className='mx-2' height={20} />
+                            <img src={img3} alt="" className='mx-2' height={20} />
 
                             {user && <Link to="/Addproduct" className="btn btn-success btn-sm mx-2">Add</Link>}
                             {!user ? (

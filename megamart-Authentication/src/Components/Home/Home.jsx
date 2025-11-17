@@ -7,6 +7,7 @@ import { Pagination, Autoplay } from 'swiper/modules';
 import Explore from '../Explore/explore';
 import Banner from '../upto60/banner';
 import Slider from '../Slider/Slider';
+import banner1 from '/src/img/11.png';
 
 const Home = () => {
     return (
@@ -22,7 +23,7 @@ const Home = () => {
 
                 <SwiperSlide>
                     <div className="banner">
-                        <img src="./src/img/11.png" alt="Banner 1" />
+                        <img src={banner1} alt="Banner 1" />
                     </div>
                 </SwiperSlide>
 
