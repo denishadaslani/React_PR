@@ -6,7 +6,7 @@ import Button from 'react-bootstrap/esm/Button';
 import { useState } from 'react';
 import { addNewRecipeAsync } from '../../services/action/RecipeAction';
 import { useNavigate } from 'react-router';
-import { useDispatch } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
 
 const Addrecipe = () => {
 
@@ -35,8 +35,8 @@ const Addrecipe = () => {
     }
 
     const Handelsubmit = (e) => {
+        e.preventDefault();
         if (!validate()) {
-            e.preventDefault();
             const newdata = { ...inputForm, id: String(Math.floor(Math.random() * 100)) };
             dispatch(addNewRecipeAsync(newdata));
             navigate('/');

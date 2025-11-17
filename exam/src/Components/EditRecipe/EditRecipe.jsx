@@ -11,7 +11,7 @@ import { useDispatch, useSelector } from 'react-redux'
 const EditRecipe = () => {
 
     const { id } = useParams();
-    const { Recipe, isUpdated } = useSelector(state => state);
+    const { Recipe, isUpdated } = useSelector(state => state.RecipeReducer);
     const [error, setError] = useState({});
 
     const initialState = {

@@ -1,0 +1,80 @@
+/* Header.css — Modern clean navbar UI without changing JSX */
+
+/* Navbar container */
+.navbar {
+  background: linear-gradient(90deg, #ffffff, #f8fafc) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  padding: 12px 0 !important;
+}
+
+/* Brand styling */
+.navbar-brand {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  color: #0f172a !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Right section layout */
+.navbar .navbar-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Add Recipe Button */
+.btn-success {
+  background: linear-gradient(90deg, #10b981, #059669) !important;
+  border: none !important;
+  padding: 8px 14px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 10px rgba(16,185,129,0.2);
+}
+
+/* SignIN button */
+.btn-warning {
+  background: linear-gradient(90deg, #fbbf24, #f59e0b) !important;
+  border: none !important;
+  padding: 8px 14px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  color: #fff !important;
+  box-shadow: 0 4px 10px rgba(251,191,36,0.2);
+}
+
+/* Logout button */
+.btn-danger {
+  background: linear-gradient(90deg, #ef4444, #dc2626) !important;
+  border: none !important;
+  padding: 7px 12px !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  color: white !important;
+  box-shadow: 0 4px 10px rgba(220,38,38,0.2);
+}
+
+/* User email text */
+.navbar .navbar-text span {
+  font-size: 15px;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* When logged in, align email + logout */
+.d-flex.align-items-center {
+  gap: 10px;
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  .navbar .navbar-text {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
