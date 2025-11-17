@@ -12,7 +12,6 @@ export const RecipeReducer = (state = initalState, action) => {
         case "ADD_RECIPE_SUC":
             return {
                 ...state,
-                // Recipes: [...state.Recipes, action.payload],
                 isCreated: true,
                 isError: ""
             }
